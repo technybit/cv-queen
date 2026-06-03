@@ -1,0 +1,27 @@
+# CodeIgniter 4 core ignores
+/vendor/
+/writable/
+/public/uploads/
+
+# Environment & config
+.env
+.env.*
+*.ini
+*.local
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Composer artifacts
+composer.lock
+
+# Logs & cache
+*.log
+.cache/
